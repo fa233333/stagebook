@@ -25,9 +25,11 @@ npm run build
 
 先读 [docs/handoff/HANDOFF.md](docs/handoff/HANDOFF.md)。每个阶段都有单独文档。
 
-## 当前限制
+## 仓库
 
-公开 GitHub 仓库尚未创建。资格申请尚未提交。详见 [docs/handoff/STAGE-3-eligibility.md](docs/handoff/STAGE-3-eligibility.md)。
+公开仓库：https://github.com/fa233333/stagebook
+
+资格申请尚未提交。详见 [docs/handoff/STAGE-3-eligibility.md](docs/handoff/STAGE-3-eligibility.md)。
 
 ## 许可证
 

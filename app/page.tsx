@@ -38,9 +38,13 @@ export default function HomePage() {
         <Card>
           <CardHeader>
             <CardTitle>公开仓库</CardTitle>
-            <CardDescription>当前数量</CardDescription>
+            <CardDescription>当前数量 {account.publicRepos}</CardDescription>
           </CardHeader>
-          <CardContent className="text-2xl font-semibold">{account.publicRepos}</CardContent>
+          <CardContent>
+            <a className="underline" href={account.repoUrl}>
+              {account.repoUrl}
+            </a>
+          </CardContent>
         </Card>
         <Card>
           <CardHeader>

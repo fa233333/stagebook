@@ -12,6 +12,8 @@
 | 2026-12-26 17:16 | 首次 `ci` 完成，结论 success | https://github.com/fa233333/stagebook/actions/runs/51926865508 |
 | 2026-12-26 17:17 | 交接更新推送后，第二次 `ci` 完成，结论 success | https://github.com/fa233333/stagebook/actions/runs/51927020349 |
 | 2026-12-26 17:18 | 记录第二次 CI 后，第三次 `ci` 完成，结论 success | https://github.com/fa233333/stagebook/actions/runs/51927101379 |
+| 2026-12-26 17:18 | 最近一次已完成的 `ci` 结论 success | https://github.com/fa233333/stagebook/actions/runs/51927192761 |
+| 2026-12-26 17:22 | 处理 CI 中的 Node 20 弃用提示，并加入 Dependabot | 本次提交 |
 
 ## 待补
 

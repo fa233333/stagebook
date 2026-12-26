@@ -1,6 +1,6 @@
 # 当前状态
 
-核对时间：2026-12-26 17:26 北京时间
+核对时间：2026-12-26 17:27 北京时间
 
 | 项目 | 状态 |
 | --- | --- |
@@ -8,7 +8,7 @@
 | 公开主页 | 可访问 |
 | 公开仓库 | [fa233333/stagebook](https://github.com/fa233333/stagebook)，默认分支 `main` |
 | 所有者权限 | admin |
-| 最近已完成 CI | [成功](https://github.com/fa233333/stagebook/actions/runs/51927677771) |
+| 最近已完成 CI | [成功](https://github.com/fa233333/stagebook/actions/runs/51928100167) |
 | 依赖更新 | 已合并 Tailwind 相关补丁；TypeScript 7 因对等依赖冲突关闭 |
 | 资格申请 | 未提交 |
 

@@ -16,7 +16,8 @@
 | 2026-12-26 17:22 | 处理 CI 中的 Node 20 弃用提示，并加入 Dependabot | `05c7834`，CI [51927677771](https://github.com/fa233333/stagebook/actions/runs/51927677771) 成功，注释为空 |
 | 2026-12-26 17:25 | 合并 `@tailwindcss/turbopack` 4.3.5 | PR #2 |
 | 2026-12-26 17:25 | 关闭不兼容的 TypeScript 7 更新 | PR #3，`eslint-config-next` 要求 TypeScript `<6.1.0` |
-| 2026-12-26 17:26 | 将 `@types/node` 对齐到 22，并补上 `tailwindcss` 4.3.5 | 本次提交 |
+| 2026-12-26 17:26 | 将 `@types/node` 对齐到 22，并补上 `tailwindcss` 4.3.5 | `a6308de` |
+| 2026-12-26 17:27 | 上述提交的 `ci` 完成，结论 success | https://github.com/fa233333/stagebook/actions/runs/51928100167 |
 
 ## 待补
 

@@ -8,7 +8,7 @@
 | 公开主页 | 可访问 |
 | 公开仓库 | [fa233333/stagebook](https://github.com/fa233333/stagebook)，默认分支 `main` |
 | 所有者权限 | admin |
-| 首次 CI | [成功](https://github.com/fa233333/stagebook/actions/runs/51926865508) |
+| 最近 CI | [成功](https://github.com/fa233333/stagebook/actions/runs/51927020349) |
 | 资格申请 | 未提交 |
 
 下一步：继续留下可公开复核的维护记录。资格申请继续暂缓，因为还没有外部使用记录。
